@@ -7,7 +7,7 @@ package il.ac.tau.cs.software1.starfleet.model;
  * the class (add "extends", change "implements"), and you may delete any method below that
  * the class inherits from another class after your changes.
  */
-public class Cylon extends myCrewMember {
+public class Cylon extends myAbstractCrewMember {
 	private final int modelNumber;
 	public Cylon(String name, int age, int yearsInService, int modelNumber) {
 		super(age, yearsInService, name);

@@ -1,11 +1,11 @@
 package il.ac.tau.cs.software1.starfleet.model;
 
-public abstract class myCrewMember implements CrewMember{
+public abstract class myAbstractCrewMember implements CrewMember{
     private final int age;
     private final int yearsInService;
     private final String name;
 
-    public myCrewMember(int age, int yearsInService, String name){
+    public myAbstractCrewMember(int age, int yearsInService, String name){
         this.age = age;
         this.yearsInService = yearsInService;
         this.name = name;
