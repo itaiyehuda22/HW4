@@ -15,7 +15,6 @@ public class Officer extends CrewWoman {
 
 	// The rank of the officer
 	public OfficerRank getRank() {
-		// TODO (Question 1): implement
 		return rank;
 	}
 }
