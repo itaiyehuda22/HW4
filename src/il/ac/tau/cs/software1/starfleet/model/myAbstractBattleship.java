@@ -12,19 +12,11 @@ public abstract class myAbstractBattleship extends myAbstractSpaceship{
     }
 
     public static int calcFirePower(List<Weapon> weapons){
-        int weaponsFirePower = 10;
-        for (Weapon weapon: weapons){
-            weaponsFirePower += weapon.getFirePower();
-        }
-        return weaponsFirePower;
+        return 10 + weapons.stream().mapToInt(Weapon::getFirePower).sum();
     }
 
     public static int calculateWeaponsCost(List<Weapon> weapons){
-        int weaponCost = 0;
-        for (Weapon weapon: weapons){
-            weaponCost += weapon.getAnnualMaintenanceCost();
-        }
-        return weaponCost;
+        return weapons.stream().mapToInt(Weapon::getAnnualMaintenanceCost).sum();
     }
 
     public List<Weapon> getWeapon(){
